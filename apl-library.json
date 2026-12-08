@@ -1,0 +1,20 @@
+{
+  "name": "langchain_sarvam_integration",
+  "package": "langchain-sarvam-integration",
+  "version": "1.0.0",
+  "title": "مكتبة langchain_sarvam_integration للغة APL",
+  "description": "مكتبة sarvam للغة APL. كلمات عربية للغة APL تلف حزمة sarvam.",
+  "entry": "langchain_sarvam_integration_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "langchain-sarvam-integration"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "langchain_sarvam_integration"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-langchain_sarvam_integration"
+}
